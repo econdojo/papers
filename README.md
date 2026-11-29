@@ -4,7 +4,7 @@ Grounded in first principles, my research develops algorithmic solutions for com
 
 ## Machine Learning
 
-* [Learning the Macroeconomic Language](/pdf/dsgeGPT.pdf), with Siddhartha Chib and Zhixun Zhang, manuscript, 2026
+* [Learning the Macroeconomic Language](/pdf/dsgeGPT.pdf), with Siddhartha Chib and Zhixun Zhang, revision requested at *Journal of Business & Economic Statistics*, 2026
 
 ## Game Theory
 
